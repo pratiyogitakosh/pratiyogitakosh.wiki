@@ -1,0 +1,7 @@
+Welcome to the pratiyogitakosh wiki!
+
+[IBPS SO](https://pratiyogitakosh.com/ibps-so-2019-2020-result-syllabus-exam-date)</a>
+
+For latest Sarkari results , sarkari naukri , government jobs notification and to get all the study material , there is one stop solution for the govt exam aspirants  to visit India’s No.1 Educational Website [Pratiyogita Kosh](https://pratiyogitakosh.com)
+
+Government Job seekers can easily get the official notification of the latest vacancy  announced by central as well as state government. Latest government jobs 2019 notifications  released can be checked easily on this page. Information such as education eligibility, syllabus, pattern, salary structure , age limit , previous years question paper related to the exams are easily available on this page. Job aspirants can make use of this page in various ways and this page lists out the job details and latest govt job openings from various sector of govt bodies whether be the state government or the central government, or it could be the private sector banks or public sector banks, teaching jobs , PSU, Civil services , SSC , Army , KVS ,[UPPCL](https://pratiyogitakosh.com/uppcl-personnel-officer), Defence sector and here you can get jobs from top private companies also.
